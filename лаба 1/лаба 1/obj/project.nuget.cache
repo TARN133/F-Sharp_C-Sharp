@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ied9V4b078bD8Qooo/xP1sm2EDK9y4bKTxd/6JX8VFGLyi8HzIbhHtR7R+1uLwVqueC15V1RkICI7+ftqjCV/Q==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Влад\\Desktop\\Универ\\программы\\лаба 1\\лаба 1\\лаба 1.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Влад\\.nuget\\packages\\fsharp.core\\6.0.5\\fsharp.core.6.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

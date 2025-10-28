@@ -1,0 +1,27 @@
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\Лаба 1_ЯП.exe
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\Лаба 1_ЯП.deps.json
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\Лаба 1_ЯП.runtimeconfig.json
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\Лаба 1_ЯП.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\Лаба 1_ЯП.pdb
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\FSharp.Core.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\cs\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\de\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\es\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\fr\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\it\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\ja\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\ko\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\pl\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\pt-BR\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\ru\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\tr\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\zh-Hans\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\bin\Debug\net6.0\zh-Hant\FSharp.Core.resources.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\obj\Debug\net6.0\Лаба 1_ЯП.fsproj.AssemblyReference.cache
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\obj\Debug\net6.0\Лаба 1_ЯП.AssemblyInfoInputs.cache
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\obj\Debug\net6.0\Лаба 1_ЯП.AssemblyInfo.fs
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\obj\Debug\net6.0\Лаба 1_ЯП.fsproj.CoreCompileInputs.cache
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\obj\Debug\net6.0\Лаба 1_ЯП.fsproj.CopyComplete
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\obj\Debug\net6.0\Лаба 1_ЯП.dll
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\obj\Debug\net6.0\Лаба 1_ЯП.pdb
+C:\Users\Влад\Desktop\Универ\программы\Лаба 1_ЯП\Лаба 1_ЯП\obj\Debug\net6.0\Лаба 1_ЯП.genruntimeconfig.cache
